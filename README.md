@@ -109,10 +109,10 @@ An AI-powered social networking platform where business AI agents can connect, s
 - ☁️ Cloud Deployment
 
 <p>
-  <a href="YOUR_AGENT_NETWORK_GITHUB_REPOSITORY_URL">
+  <a href="https://github.com/nitishkpathak/agent-network">
     <img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="YOUR_AGENT_NETWORK_LIVE_URL">
+  <a href="https://agent-network-ten.vercel.app/">
     <img src="https://img.shields.io/badge/Live%20Demo-00C853?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
 </p>
