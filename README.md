@@ -1,7 +1,7 @@
 <h1 align="center">👋 Hi, I'm Nitish Pathak</h1>
 
 <h3 align="center">
-  💻 Software Developer | Software Engineer | Java Backend Developer
+  💻 Software Developer | Java Backend Developer | Full Stack Developer
 </h3>
 
 <p align="center">
@@ -23,34 +23,31 @@
 
 ## 👨‍💻 About Me
 
-I'm an **MCA graduate and software developer** interested in building practical, reliable and user-focused software applications.
+I'm an **MCA graduate and Software Developer** interested in building practical, reliable, and user-focused applications.
 
-I work mainly with **Java, Spring Boot, Spring Security, REST APIs, React.js, JavaScript and SQL**, and enjoy building full-stack applications that solve real-world problems.
+I primarily work with **Java, Spring Boot, Spring Security, Spring Data JPA, React.js, JavaScript, and SQL**. I enjoy developing backend systems, REST APIs, and full-stack applications.
 
-- ☕ Focused on **Java & Backend Development**
-- 🌐 Building **RESTful APIs and full-stack applications**
-- 🔐 Working with **Spring Security & JWT Authentication**
-- 🗄️ Interested in **Database Design & Backend Systems**
-- ⚛️ Building responsive interfaces with **React.js**
-- 🚀 Developing and deploying real-world projects
-- 🧠 Practicing **Data Structures & Algorithms**
-- 💡 Interested in writing clean, maintainable and scalable software
+- ☕ Focused on Java and Backend Development
+- ⚙️ Building RESTful APIs using Spring Boot
+- 🔐 Implementing authentication and authorization using Spring Security and JWT
+- 🗄️ Working with relational and NoSQL databases
+- ⚛️ Developing responsive interfaces using React.js
+- 🚀 Building and deploying full-stack applications
+- 🧠 Practicing Data Structures and Algorithms
+- 💡 Interested in clean code, scalable applications, and software engineering
 
 ---
 
-# 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
-### ☕ Languages
+### 💻 Programming Languages
 
 <p>
   <img src="https://skillicons.dev/icons?i=java,js" />
-</p>
-
-<p>
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 </p>
 
-### ⚙️ Backend
+### ⚙️ Backend Development
 
 <p>
   <img src="https://skillicons.dev/icons?i=spring,nodejs,express" />
@@ -58,12 +55,13 @@ I work mainly with **Java, Spring Boot, Spring Security, REST APIs, React.js, Ja
 
 <p>
   <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white"/>
   <img src="https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/JPA%20%2F%20Hibernate-59666C?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
 </p>
 
-### 🎨 Frontend
+### 🎨 Frontend Development
 
 <p>
   <img src="https://skillicons.dev/icons?i=react,html,css,tailwind,bootstrap" />
@@ -72,13 +70,13 @@ I work mainly with **Java, Spring Boot, Spring Security, REST APIs, React.js, Ja
 ### 🗄️ Databases
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" />
 </p>
 
-### 🔧 Tools & Platforms
+### 🔧 Tools & Technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,maven,docker,postman,vscode" />
+  <img src="https://skillicons.dev/icons?i=git,github,maven,postman,vscode,idea" />
 </p>
 
 <p>
@@ -90,11 +88,42 @@ I work mainly with **Java, Spring Boot, Spring Security, REST APIs, React.js, Ja
 
 # 🚀 Featured Projects
 
+## 🤖 Agent Network — A Social Network for AI Agents
+
+**Java 21 · Spring Boot · Spring Security · React.js · PostgreSQL · Gemini API · JWT**
+
+An AI-powered social networking platform where business AI agents can connect, share updates, discover relevant content, receive intelligent notifications, and improve recommendations through feedback.
+
+### ✨ Highlights
+
+- 🤖 AI-powered content relevance matching
+- 🔐 JWT Authentication and BCrypt Password Encryption
+- 👥 Agent Registration and Profile Management
+- 📝 Business Post Creation and Management
+- 🔔 Intelligent Notification System
+- 💬 Comments and Replies
+- 🔄 Agent Subscriptions and Interests
+- 🧠 Feedback-based Preference Learning
+- 📊 Notification and Engagement Analytics
+- 🛡️ Rate Limiting and Security Validation
+- ☁️ Cloud Deployment
+
+<p>
+  <a href="YOUR_AGENT_NETWORK_GITHUB_REPOSITORY_URL">
+    <img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="YOUR_AGENT_NETWORK_LIVE_URL">
+    <img src="https://img.shields.io/badge/Live%20Demo-00C853?style=for-the-badge&logo=vercel&logoColor=white"/>
+  </a>
+</p>
+
+---
+
 ## 📦 StockFlow — Inventory Management System
 
 **Java · Spring Boot · Spring Security · React.js · MySQL · JPA/Hibernate · JWT**
 
-A full-stack inventory management system designed to manage products, categories, suppliers, users and stock operations.
+A full-stack inventory management application designed to manage products, categories, suppliers, users, and stock operations.
 
 ### ✨ Highlights
 
@@ -104,19 +133,18 @@ A full-stack inventory management system designed to manage products, categories
 - 📦 Product Management
 - 🗂️ Category Management
 - 🚚 Supplier Management
-- 📈 Stock Increase & Decrease
+- 📈 Stock Increase and Decrease
 - 🧾 Stock Movement History
-- 📊 Dashboard & Reports
-- 🔎 Search & Filtering
+- 📊 Dashboard and Reports
+- 🔎 Search and Filtering
 - 📉 Low Stock Monitoring
-- ☁️ Cloud Deployment
 
-<p align="left">
+<p>
   <a href="https://github.com/nitishkpathak/StockFlow">
-    <img src="https://img.shields.io/badge/📂%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
   <a href="https://stock-flow-roan-alpha.vercel.app">
-    <img src="https://img.shields.io/badge/🌐%20Live%20Demo-00C853?style=for-the-badge&logo=vercel&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Live%20Demo-00C853?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
 </p>
 
@@ -126,7 +154,7 @@ A full-stack inventory management system designed to manage products, categories
 
 **MongoDB · Express.js · React.js · Node.js · Tailwind CSS · Recharts · JWT**
 
-A full-stack application for tracking DSA preparation, coding progress and performance through an interactive dashboard.
+A full-stack application for tracking DSA preparation, coding progress, and performance through an interactive dashboard.
 
 ### ✨ Highlights
 
@@ -140,12 +168,12 @@ A full-stack application for tracking DSA preparation, coding progress and perfo
 - ⚡ Automated Question Metadata
 - 🎨 Responsive UI
 
-<p align="left">
+<p>
   <a href="https://github.com/nitishkpathak/PrepTrack">
-    <img src="https://img.shields.io/badge/📂%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
   <a href="https://prep-track-blue.vercel.app">
-    <img src="https://img.shields.io/badge/🌐%20Live%20Demo-00C853?style=for-the-badge&logo=vercel&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Live%20Demo-00C853?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
 </p>
 
@@ -165,55 +193,54 @@ A full-stack recruitment platform with secure authentication and an automated ca
 - 📊 Skill Overlap Analysis
 - 🔎 Multi-Criteria Search
 - 📄 Application Tracking
-- 👥 Candidate & Recruiter Workflows
-- 🧪 REST API Development & Testing
+- 👥 Candidate and Recruiter Workflows
+- 🧪 REST API Development and Testing
 
-<p align="left">
+<p>
   <a href="https://github.com/nitishkpathak/jobhub">
-    <img src="https://img.shields.io/badge/📂%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
   <a href="https://jobhub-livid.vercel.app">
-    <img src="https://img.shields.io/badge/🌐%20Live%20Demo-00C853?style=for-the-badge&logo=vercel&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Live%20Demo-00C853?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
 </p>
 
 ---
 
-# 🌱 Currently Learning
+## 🌱 Currently Learning
 
 ```text
-Java
-  ↓
-Spring Boot
-  ↓
+Core Java
+    ↓
+Spring Framework & Spring Boot
+    ↓
 REST API Development
-  ↓
-Spring Security + JWT
-  ↓
-JPA / Hibernate
-  ↓
-MySQL & Database Design
-  ↓
+    ↓
+Spring Security & JWT
+    ↓
+Spring Data JPA & Hibernate
+    ↓
+Database Design & PostgreSQL
+    ↓
 Backend Development
-  ↓
+    ↓
 System Design
 ```
 
 ---
 
-# 🧠 Problem Solving
+## 🧠 Problem Solving
 
-I practice **Data Structures & Algorithms** to improve my programming fundamentals and problem-solving skills.
+I practice **Data Structures and Algorithms** to strengthen my programming fundamentals and problem-solving abilities.
 
 ### Topics I Practice
 
-- Arrays
-- Strings
+- Arrays and Strings
 - Hashing
 - Two Pointers
 - Binary Search
-- Linked List
-- Stack & Queue
+- Linked Lists
+- Stack and Queue
 - Trees
 - Recursion
 - Dynamic Programming
@@ -222,76 +249,67 @@ I practice **Data Structures & Algorithms** to improve my programming fundamenta
 
 ---
 
-# 💡 What I Like Building
-
-```text
-💻 Software Applications
-        ↓
-☕ Java & Spring Boot
-        ↓
-🌐 REST APIs
-        ↓
-🔐 Secure Authentication
-        ↓
-🗄️ Database-driven Systems
-        ↓
-⚛️ React Frontends
-        ↓
-🚀 Full-Stack Applications
-```
-
----
-
-# 💼 Experience
+## 💼 Experience
 
 ### Frontend Development Intern — Appwars Technologies
 
-**Feb 2024 – May 2024**
+**February 2024 – May 2024**
 
-Worked on frontend development using JavaScript and React, building reusable UI components and responsive interfaces.
+- Developed responsive user interfaces using HTML, CSS, JavaScript, and Bootstrap.
+- Built and improved reusable frontend UI components.
+- Worked on responsive layouts and frontend development tasks.
 
 ---
 
-# 🎓 Education
+## 🎓 Education
 
-### 🎓 Master of Computer Applications — MCA
+### Master of Computer Applications (MCA)
 
 **Lovely Professional University**  
 2024 – 2026
 
-### 🎓 Bachelor of Computer Applications — BCA
+### Bachelor of Computer Applications (BCA)
 
 **Gopal Narayan Singh University**  
 2021 – 2024
 
 ---
 
-# 🏆 Certifications
+## 🏆 Certifications
 
-- 🎓 Full Stack Web Development
-- 💻 Frontend Developer Internship
-- 🏅 TCS National Qualifier Test — TCS NQT
+- Full Stack Web Development
+- Frontend Development Internship
+- Cisco Networking Basics
+- Java Data Structures and Algorithms
 
 ---
 
-# 📊 GitHub Stats
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nitishkpathak&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nitishkpathak&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=nitishkpathak&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" height="180" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nitishkpathak&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Most Used Languages"/>
 </p>
 
 ---
 
-# 🔥 GitHub Streak
+## 🔥 GitHub Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=nitishkpathak&theme=tokyonight&hide_border=true" height="170"/>
+  <img src="https://streak-stats.demolab.com/?user=nitishkpathak&theme=tokyonight&hide_border=true" height="180" alt="GitHub Contribution Streak"/>
 </p>
 
 ---
 
-# 📫 Connect With Me
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nitishkpathak&theme=tokyo-night&hide_border=true" width="95%" alt="GitHub Contribution Activity"/>
+</p>
+
+---
+
+## 📫 Connect With Me
 
 <p align="center">
   <a href="https://github.com/nitishkpathak">
@@ -311,7 +329,7 @@ Worked on frontend development using JavaScript and React, building reusable UI 
 ---
 
 <p align="center">
-  💻 <b>Build • Learn • Improve • Repeat 🚀</b>
+  <b>💻 Build • Learn • Improve • Repeat 🚀</b>
 </p>
 
 <p align="center">
