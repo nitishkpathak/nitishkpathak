@@ -304,7 +304,7 @@ I practice **Data Structures and Algorithms** to strengthen my programming funda
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nitishkpathak&theme=tokyo-night&hide_border=true" width="95%" alt="GitHub Contribution Activity"/>
+  <img src="https://gitshine.com/graph?username=nitishkpathak&theme=tokyo-night&hide_border=true" width="95%" alt="GitHub Contribution Activity"/>
 </p>
 
 ---
